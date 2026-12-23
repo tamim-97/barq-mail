@@ -4,9 +4,9 @@
 
 بريد مؤقت مجاني لويندوز، بدون تسجيل وبدون إعلانات، وأداة لتغيير إعدادات الشبكة.
 
-**[حمّل آخر نسخة](https://github.com/tamim-97/barq-mail/releases/latest)**
+**[حمّل آخر نسخة](https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe)**
 
-1. افتح الرابط وحمّل ملف `BarqMail-Setup` اللي نهايته `.exe`.
+1. اضغط الرابط، وينزل ملف `BarqMail-Setup.exe` مباشرة.
 2. شغّله. إذا طلع تحذير ويندوز، اضغط **More info** ثم **Run anyway**. التحذير يطلع لأن البرنامج ما عنده توقيع مدفوع.
 
 يحتاج ويندوز 10 أو 11 (64-bit) وإنترنت. التحديثات توصل من داخل البرنامج.
