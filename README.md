@@ -8,7 +8,7 @@
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 </p>
 
-<p align="center" dir="rtl">التحميل مجاني، والتشغيل يحتاج مفتاح تفعيل.</p>
+<p align="center" dir="rtl">التحميل مجاني، وتكدر تجرب البرنامج كامل 30 دقيقة بدون مفتاح.</p>
 
 <p align="center" dir="rtl">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="آخر نسخة"></a>
@@ -28,7 +28,7 @@
 
 1. **[حمّل الملف](https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
-3. افتح **برق ميل** واكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
+3. افتح **برق ميل** وابدأ التجربة المجانية (30 دقيقة، مرة وحدة لكل حاسبة)، أو اكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
 
 <p align="center" dir="rtl"><img src="docs/key.png" width="760" alt="شاشة كتابة مفتاح التفعيل"></p>
 
@@ -185,7 +185,7 @@ Get-FileHash "$HOME\Downloads\BarqMail-Setup.exe"
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 </p>
 
-<p align="center">The download is free. Running the app needs an activation key.</p>
+<p align="center">The download is free, and you can try the full app for 30 minutes without a key.</p>
 
 <p align="center">
 <img src="docs/card-mail-en.png" width="49%" alt="Temporary email: a ready address with no sign-up, copy codes in one click">
@@ -195,7 +195,7 @@ Get-FileHash "$HOME\Downloads\BarqMail-Setup.exe"
 </p>
 
 1. Download the installer and run it. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the app has no paid signature.
-2. Enter your key. No key yet? [Ask on Discord](https://discord.gg/KgVJQ3M3mH). Each key works on one computer.
+2. Start the free trial (30 minutes, once per computer) or enter your key. No key yet? [Ask on Discord](https://discord.gg/KgVJQ3M3mH). Each key works on one computer.
 3. Press **English** at the top of the app once it is activated.
 
 <p align="center"><img src="docs/dark-english.png" width="760" alt="Barq Mail in English with the dark theme"></p>
