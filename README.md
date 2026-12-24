@@ -1,23 +1,23 @@
 <div dir="rtl">
 
-<p align="center"><img src="docs/banner.png" width="100%" alt="برق ميل: إيميل مؤقت بضغطة، والرمز يوصلك جاهز للنسخ. لويندوز 10 و11."></p>
+<p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="برق ميل: إيميل مؤقت بضغطة، والرمز يوصلك جاهز للنسخ. لويندوز 10 و11."></p>
 
-<p align="center">
-<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download.png" height="56" alt="حمّل برق ميل"></a>
-<a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key.png" height="56" alt="اطلب مفتاح من الديسكورد"></a>
-<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="56" alt="شنو الجديد بآخر نسخة"></a>
+<p align="center" dir="rtl">
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل برق ميل"></a>
+<a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key.png" height="50" alt="اطلب مفتاح من الديسكورد"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 </p>
 
-<p align="center">التحميل مجاني، والتشغيل يحتاج مفتاح تفعيل.</p>
+<p align="center" dir="rtl">التحميل مجاني، والتشغيل يحتاج مفتاح تفعيل.</p>
 
-<p align="center">
+<p align="center" dir="rtl">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="آخر نسخة"></a>
 <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0b6b63" alt="ويندوز 10 و 11">
 </p>
 
-<p align="center"><a href="#install">التثبيت</a> · <a href="#mail">البريد</a> · <a href="#network">الـ IP</a> · <a href="#boost">التسريع</a> · <a href="#hide">التخفي</a> · <a href="#faq">أسئلة شائعة</a> · <a href="#contact">تواصل</a> · <a href="#english">English</a></p>
+<p align="center" dir="rtl"><a href="#install">التثبيت</a> · <a href="#mail">البريد</a> · <a href="#network">الـ IP</a> · <a href="#boost">التسريع</a> · <a href="#hide">التخفي</a> · <a href="#faq">أسئلة شائعة</a> · <a href="#contact">تواصل</a> · <a href="#english">English</a></p>
 
-<p align="center">
+<p align="center" dir="rtl">
 <a href="#mail"><img src="docs/card-mail.png" width="49%" alt="البريد المؤقت: عنوان جاهز بدون تسجيل، والرمز ينسخ بضغطة"></a>
 <a href="#network"><img src="docs/card-ip.png" width="49%" alt="تغيير الـ IP: غيّر IP وDNS وMAC، وارجع للأصل بضغطة"></a>
 <a href="#boost"><img src="docs/card-boost.png" width="49%" alt="تسريع النت: قيس سرعتك، وركّب أسرع DNS إلك"></a>
@@ -30,7 +30,7 @@
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
 3. افتح **برق ميل** واكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
 
-<p align="center"><img src="docs/key.png" width="760" alt="شاشة كتابة مفتاح التفعيل"></p>
+<p align="center" dir="rtl"><img src="docs/key.png" width="760" alt="شاشة كتابة مفتاح التفعيل"></p>
 
 كل مفتاح يشتغل على حاسبة وحدة. ونوع اشتراكك وشكد باقي بيه يطلعون فوق بالبرنامج.
 
@@ -42,7 +42,7 @@
 
 اضغط **نسخ العنوان** والصقه بالموقع اللي تسجل بيه. الرسالة تظهر وحدها، وإذا بيها رمز يطلع بالشريط الأصفر وتنسخه بضغطة.
 
-<p align="center"><img src="docs/code.png" width="760" alt="رسالة بيها رمز تحقق، والرمز ظاهر بالشريط الأصفر"></p>
+<p align="center" dir="rtl"><img src="docs/code.png" width="760" alt="رسالة بيها رمز تحقق، والرمز ظاهر بالشريط الأصفر"></p>
 
 - **رابط بدل الرمز؟** يطلع زر **فعّل الحساب** ويفتحه بالمتصفح. تأكد إن اسم الموقع هو نفسه اللي سجلت بيه.
 - **تسجل من الموبايل؟** اضغط زر الـ QR وامسحه بالكاميرا.
@@ -51,20 +51,20 @@
 
 <details><summary><b>شوف زر التفعيل وقائمة العناوين</b></summary>
 
-<p align="center"><img src="docs/activate.png" width="760" alt="زر فعّل الحساب"></p>
-<p align="center"><img src="docs/addresses.png" width="760" alt="قائمة العناوين وأسماؤها"></p>
+<p align="center" dir="rtl"><img src="docs/activate.png" width="760" alt="زر فعّل الحساب"></p>
+<p align="center" dir="rtl"><img src="docs/addresses.png" width="760" alt="قائمة العناوين وأسماؤها"></p>
 
 </details>
 
 سد النافذة ويبقى البرنامج شغال يمّ الساعة. من توصل رسالة يطلع لك تنبيه، وتنسخ الرمز منه مباشرة. حتى تطفيه تماماً، كلك يمين على أيقونته واختار **خروج**.
 
-<p align="center"><img src="docs/popup.png" width="400" alt="تنبيه بيه زر نسخ الرمز"></p>
+<p align="center" dir="rtl"><img src="docs/popup.png" width="400" alt="تنبيه بيه زر نسخ الرمز"></p>
 
 <h2 id="network">تغيير الـ IP</h2>
 
 ويندوز يطلب موافقتك قبل أي تغيير، والنت ينقطع لحظات ويرجع.
 
-<p align="center"><img src="docs/network.png" width="760" alt="قسم تغيير الـ IP (الأرقام بالصورة للتوضيح)"></p>
+<p align="center" dir="rtl"><img src="docs/network.png" width="760" alt="قسم تغيير الـ IP (الأرقام بالصورة للتوضيح)"></p>
 
 | الزر | شنو يسوي |
 |---|---|
@@ -84,7 +84,7 @@
 
 يقيس التحميل والرفع والبنگ، ويجرب سيرفرات الـ DNS ويركّب لك الأسرع. الـ DNS يخلي المواقع تبدي تفتح أسرع، بس ما يزيد سرعة التحميل ولا ينزّل بنگ الألعاب.
 
-<p align="center"><img src="docs/boost.png" width="760" alt="قياس سرعة النت ومقارنة سيرفرات الـ DNS"></p>
+<p align="center" dir="rtl"><img src="docs/boost.png" width="760" alt="قياس سرعة النت ومقارنة سيرفرات الـ DNS"></p>
 
 <h2 id="hide">التخفي</h2>
 
@@ -94,7 +94,7 @@
 
 هذا القسم ما يخفي عنوانك على الإنترنت عن المواقع.
 
-<p align="center"><img src="docs/hide.png" width="760" alt="قسم التخفي"></p>
+<p align="center" dir="rtl"><img src="docs/hide.png" width="760" alt="قسم التخفي"></p>
 
 <h2 id="faq">أسئلة شائعة</h2>
 
@@ -180,9 +180,9 @@ Get-FileHash "$HOME\Downloads\BarqMail-Setup.exe"
 **Barq Mail** gives you a temporary email address on Windows 10 and 11 (64-bit), and puts the verification code in front of you, ready to copy.
 
 <p align="center">
-<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download-en.png" height="56" alt="Download Barq Mail"></a>
-<a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key-en.png" height="56" alt="Get a key on Discord"></a>
-<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="56" alt="What's new in the latest version"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Barq Mail"></a>
+<a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key-en.png" height="50" alt="Get a key on Discord"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 </p>
 
 <p align="center">The download is free. Running the app needs an activation key.</p>
