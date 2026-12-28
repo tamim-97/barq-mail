@@ -3,7 +3,7 @@
 <p align="center" dir="rtl"><img src="docs/banner.png" width="100%" alt="برق ميل: إيميل مؤقت بضغطة، والرمز يوصلك جاهز للنسخ. لويندوز 10 و11."></p>
 
 <p align="center" dir="rtl">
-<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل تميم برق"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download.png" height="50" alt="حمّل تميم برق"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key.png" height="50" alt="اطلب مفتاح من الديسكورد"></a>
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 </p>
@@ -30,7 +30,7 @@
 
 <h2 id="install">التثبيت</h2>
 
-1. **[حمّل الملف](https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe)** وشغّله من مجلد التنزيلات.
+1. **[حمّل الملف](https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe)** وشغّله من مجلد التنزيلات.
 2. إذا طلعت شاشة زرگة من ويندوز، اضغط **More info** وبعدها **Run anyway**. تطلع لأن البرنامج ما عنده توقيع مدفوع.
 3. افتح **تميم برق** وابدأ التجربة المجانية (30 دقيقة، مرة وحدة لكل حاسبة)، أو اكتب مفتاح التفعيل. ما عندك مفتاح؟ [اطلبه من الديسكورد](https://discord.gg/KgVJQ3M3mH).
 4. اضغط **نزّل** عند برق ميل، وافتحه.
@@ -161,7 +161,7 @@
 افتح PowerShell واكتب:
 
 ```powershell
-Get-FileHash "$HOME\Downloads\BarqMail-Setup.exe"
+Get-FileHash "$HOME\Downloads\TamimBarq-Setup.exe"
 ```
 
 وقارن الناتج ويا رقم SHA-256 المكتوب يمّ الملف [بصفحة النسخة](https://github.com/tamim-97/barq-mail/releases/latest).
@@ -193,7 +193,7 @@ Get-FileHash "$HOME\Downloads\BarqMail-Setup.exe"
 <p align="center"><b>Barq Mail is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
 
 <p align="center">
-<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/BarqMail-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
+<a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
 <a href="https://discord.gg/KgVJQ3M3mH"><img src="docs/btn-key-en.png" height="50" alt="Get a key on Discord"></a>
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 </p>
