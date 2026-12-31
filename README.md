@@ -8,11 +8,11 @@
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new.png" height="50" alt="شنو الجديد بآخر نسخة"></a>
 </p>
 
-<p align="center" dir="rtl"><b>برق ميل صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح الأقسام الأربعة.</p>
+<p align="center" dir="rtl"><b>برق ميل صار قسم جوة برنامج واحد اسمه «تميم برق».</b><br>التحميل مجاني، وتكدر تجربه 30 دقيقة، وبعدها مفتاح واحد يفتح كل الأقسام.</p>
 
-<p align="center" dir="rtl"><img src="docs/family.png" width="760" alt="الصفحة الرئيسية لتميم برق، وبيها الأقسام الأربعة"></p>
+<p align="center" dir="rtl"><img src="docs/family.png" width="760" alt="الصفحة الرئيسية لتميم برق، وبيها الأقسام الخمسة"></p>
 
-<p align="center" dir="rtl">برق ميل · <a href="https://tamim-development.github.io/pc-doctor.html">برق دكتور</a> · <a href="https://tamim-development.github.io/barq-setup.html">برق سيت‑أب</a> · <a href="https://tamim-development.github.io/barq-browser.html">متصفح برق</a></p>
+<p align="center" dir="rtl">برق ميل · <a href="https://tamim-development.github.io/pc-doctor.html">برق دكتور</a> · <a href="https://tamim-development.github.io/barq-setup.html">برق سيت‑أب</a> · <a href="https://tamim-development.github.io/barq-sound.html">برق ساوند</a> · <a href="https://tamim-development.github.io/barq-loader.html">برق تحميل</a></p>
 
 <p align="center" dir="rtl">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="https://img.shields.io/github/v/release/tamim-97/barq-mail?label=version&color=0b6b63" alt="آخر نسخة"></a>
@@ -111,7 +111,7 @@
 
 <details><summary><b>شلون أحصل على مفتاح؟</b></summary>
 
-ادخل [الديسكورد](https://discord.gg/KgVJQ3M3mH) واطلب مفتاح. المفتاح يفتح الأقسام الأربعة سوة. ومفتاح برق ميل القديم يبقى يشتغل.
+ادخل [الديسكورد](https://discord.gg/KgVJQ3M3mH) واطلب مفتاح. المفتاح يفتح كل الأقسام سوة. ومفتاح برق ميل القديم يبقى يشتغل.
 
 </details>
 <details><summary><b>بدّلت حاسبتي، والمفتاح ما يشتغل؟</b></summary>
@@ -190,7 +190,7 @@ Get-FileHash "$HOME\Downloads\TamimBarq-Setup.exe"
 
 **Barq Mail** gives you a temporary email address on Windows 10 and 11 (64-bit), and puts the verification code in front of you, ready to copy.
 
-<p align="center"><b>Barq Mail is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens all four sections.</p>
+<p align="center"><b>Barq Mail is now a section of one program: Tamim Barq.</b><br>Free to download, with a 30-minute trial. After that, one key opens every section.</p>
 
 <p align="center">
 <a href="https://github.com/tamim-97/barq-mail/releases/latest/download/TamimBarq-Setup.exe"><img src="docs/btn-download-en.png" height="50" alt="Download Tamim Barq"></a>
@@ -198,9 +198,9 @@ Get-FileHash "$HOME\Downloads\TamimBarq-Setup.exe"
 <a href="https://github.com/tamim-97/barq-mail/releases/latest"><img src="docs/btn-new-en.png" height="50" alt="What's new in the latest version"></a>
 </p>
 
-<p align="center"><img src="docs/family-en.png" width="760" alt="The home page of Tamim Barq with its four sections"></p>
+<p align="center"><img src="docs/family-en.png" width="760" alt="The home page of Tamim Barq with its five sections"></p>
 
-<p align="center">Barq Mail · <a href="https://tamim-development.github.io/pc-doctor.html">Barq Doctor</a> · <a href="https://tamim-development.github.io/barq-setup.html">Barq Setup</a> · <a href="https://tamim-development.github.io/barq-browser.html">Barq Browser</a></p>
+<p align="center">Barq Mail · <a href="https://tamim-development.github.io/pc-doctor.html">Barq Doctor</a> · <a href="https://tamim-development.github.io/barq-setup.html">Barq Setup</a> · <a href="https://tamim-development.github.io/barq-sound.html">Barq Sound</a> · <a href="https://tamim-development.github.io/barq-loader.html">Barq Loader</a></p>
 
 <p align="center">
 <img src="docs/card-mail-en.png" width="49%" alt="Temporary email: a ready address with no sign-up, copy codes in one click">
